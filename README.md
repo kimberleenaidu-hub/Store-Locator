@@ -1,4 +1,4 @@
-# twentyfour.store Store Locator
+# Store Locator
 Version 1.0.0
 
 A WordPress plugin for a branded, searchable store locator. It includes a scrollable store list, Google Maps JavaScript API map, clickable yellow cap store markers, information popups, directions links, browser-based "Use my location", and a WordPress admin area for managing stores.
