@@ -102,8 +102,22 @@ The frontend uses twentyfour.store-inspired black, white and bright yellow (`#FF
 ## Support / customization
 The plugin is supplied as a starter implementation. Test it on a staging site before using it on a live production website. Back up the WordPress site before installing updates or custom modifications.
 
-
 ## Import locations from another locator
 Open **WordPress Dashboard → Store Locator → Import Stores** and upload a CSV (`.csv`), JSON (`.json`) or GeoJSON (`.geojson`) export. CSV files need a header row. JSON may be an array of store objects or an object containing a `stores` or `locations` array. GeoJSON FeatureCollections with Point features are supported; GeoJSON coordinate order is longitude, latitude.
 
 Common recognised fields include `name` / `store_name` / `title`, `address` / `formatted_address`, `phone` / `telephone`, `email`, `website` / `url`, `latitude` / `lat`, `longitude` / `lng` / `lon`, and `featured`. Store name is required. Imported records are published immediately. Importing adds records; it does not overwrite or delete existing stores. Check the imported stores and correct any missing coordinates before publishing the locator.
+
+Front End Design:
+<img width="2023" height="1162" alt="Screenshot 2026-12-04 082911" src="https://github.com/user-attachments/assets/e6758131-c3e1-4834-a4e3-462b4fc33dbd" />
+
+Back End Stores Layout:
+<img width="3448" height="634" alt="Screenshot 2026-12-04 082956" src="https://github.com/user-attachments/assets/1c064b03-477b-4a23-aaa1-2e763b09863a" />
+
+Add a New Store:
+<img width="3173" height="1103" alt="Screenshot 2026-12-04 083014" src="https://github.com/user-attachments/assets/cff791c7-336c-4aca-b700-ff81af10cf78" />
+
+Import Stores:
+<img width="1592" height="718" alt="Screenshot 2026-12-04 083024" src="https://github.com/user-attachments/assets/0b0b85a0-342d-48b0-a7cf-6c2734d61b4c" />
+
+Settings (API Key):
+<img width="1754" height="603" alt="Screenshot 2026-12-04 083033" src="https://github.com/user-attachments/assets/1311b3c1-3f35-4e4b-8ccf-aa32b1b119f9" />
